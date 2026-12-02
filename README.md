@@ -26,7 +26,7 @@ Alembic · aiohttp · pytest · Docker Compose.
 Требования: Docker и Docker Compose v2.
 
 ```bash
-git clone https://gitlab.com/armpetrosian/deribit-price-tracker.git
+git clone https://github.com/armpetrosian/deribit-price-tracker.git
 cd deribit-price-tracker
 cp .env.example .env
 docker compose up -d --build
